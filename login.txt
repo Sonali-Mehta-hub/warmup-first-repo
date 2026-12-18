@@ -1,0 +1,6 @@
+Login Feature
+
+1. User enters email.
+2. User enters password.
+3. System validates credentials.
+4. User gets access after successful login.
